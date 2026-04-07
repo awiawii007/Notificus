@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Notificus</title>
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: #f9fafb;
+      color: #1a1a1a;
+      line-height: 1.7;
+      padding: 0 16px 64px;
+    }
+    .container { max-width: 720px; margin: 0 auto; }
+    header {
+      padding: 48px 0 32px;
+      border-bottom: 1px solid #e5e7eb;
+      margin-bottom: 40px;
+    }
+    .badge {
+      display: inline-block;
+      background: #e8f0ec;
+      color: #2d6a4f;
+      font-size: 12px;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      padding: 4px 10px;
+      border-radius: 99px;
+      margin-bottom: 12px;
+    }
+    h1 { font-size: 28px; font-weight: 800; color: #111; margin-bottom: 8px; }
+    .meta { font-size: 14px; color: #6b7280; }
+    h2 {
+      font-size: 18px;
+      font-weight: 700;
+      color: #111;
+      margin: 40px 0 12px;
+      padding-bottom: 8px;
+      border-bottom: 1px solid #e5e7eb;
+    }
+    p { margin-bottom: 14px; font-size: 15px; color: #374151; }
+    ul { margin: 0 0 14px 20px; }
+    li { margin-bottom: 6px; font-size: 15px; color: #374151; }
+    .table-wrap { overflow-x: auto; margin-bottom: 20px; }
+    table { width: 100%; border-collapse: collapse; }
+    th, td { text-align: left; padding: 10px 12px; border: 1px solid #e5e7eb; font-size: 14px; }
+    th { background: #f3f4f6; font-weight: 700; color: #374151; }
+    td { color: #374151; }
+    .highlight {
+      background: #f0fdf4;
+      border: 1px solid #bbf7d0;
+      border-radius: 8px;
+      padding: 14px 16px;
+      margin-bottom: 20px;
+      font-size: 14px;
+    }
+    .highlight strong { color: #166534; }
+    a { color: #2d6a4f; }
+    footer { margin-top: 56px; padding-top: 24px; border-top: 1px solid #e5e7eb; font-size: 13px; color: #9ca3af; }
+  </style>
+</head>
+<body>
+<div class="container">
+
+  <header>
+    <div class="badge">Notificus</div>
+    <h1>Privacy Policy</h1>
+    <p class="meta">Effective date: April 6, 2026 &nbsp;·&nbsp; Last updated: April 6, 2026</p>
+  </header>
+
+  <div class="highlight">
+    <strong>Short version:</strong> Notificus processes everything on your device. Your notifications, contacts, and app data never leave your phone unless you explicitly enable the optional AI summary feature (Pro only), which sends only anonymized metadata — never the content of your messages.
+  </div>
+
+  <!-- 1 -->
+  <h2>1. About This Policy</h2>
+  <p>This Privacy Policy explains how Notificus ("we", "our", or "the app") handles information when you use the Notificus Android application. By using the app, you agree to the practices described here.</p>
+  <p>If you have questions, contact us at: <a href="mailto:azbrandingid@gmail.com">azbrandingid@gmail.com</a></p>
+
+  <!-- 2 -->
+  <h2>2. What Data We Access and Why</h2>
+  <p>Notificus requests the following Android permissions. All processing happens entirely on your device, except where noted.</p>
+
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th>Permission / Data</th>
+          <th>Why It Is Needed</th>
+          <th>Sent Anywhere?</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td><strong>Notification access</strong><br><small>(BIND_NOTIFICATION_LISTENER_SERVICE)</small></td>
+          <td>Intercepts incoming notifications so the app can hold non-VIP notifications until your scheduled digest times, and lets VIP notifications pass through immediately.</td>
+          <td>No — stays on device</td>
+        </tr>
+        <tr>
+          <td><strong>Contacts</strong><br><small>(READ_CONTACTS)</small></td>
+          <td>Lets you choose phone contacts as VIPs so their notifications always reach you immediately. Contact names and phone numbers are stored locally only.</td>
+          <td>No — stays on device</td>
+        </tr>
+        <tr>
+          <td><strong>App usage statistics</strong><br><small>(PACKAGE_USAGE_STATS)</small></td>
+          <td>Reads how often you use each installed app so the VIP Rules screen can suggest your most-used apps at the top of the list. No usage history leaves the device.</td>
+          <td>No — stays on device</td>
+        </tr>
+        <tr>
+          <td><strong>Installed apps list</strong></td>
+          <td>Displays your installed apps in the VIP picker. The list is never uploaded.</td>
+          <td>No — stays on device</td>
+        </tr>
+        <tr>
+          <td><strong>Do Not Disturb control</strong><br><small>(ACCESS_NOTIFICATION_POLICY)</small></td>
+          <td>Suppresses sounds and vibration from non-VIP notifications during Focus Mode sessions.</td>
+          <td>No — stays on device</td>
+        </tr>
+        <tr>
+          <td><strong>Post notifications</strong><br><small>(POST_NOTIFICATIONS)</small></td>
+          <td>Sends digest reminder notifications at your scheduled digest times.</td>
+          <td>No — local only</td>
+        </tr>
+        <tr>
+          <td><strong>Exact alarms</strong><br><small>(SCHEDULE_EXACT_ALARM, USE_EXACT_ALARM)</small></td>
+          <td>Schedules digest notifications to fire at precise times you configure.</td>
+          <td>No — local only</td>
+        </tr>
+        <tr>
+          <td><strong>Receive boot completed</strong><br><small>(RECEIVE_BOOT_COMPLETED)</small></td>
+          <td>Re-schedules your digest alarms automatically after your device restarts.</td>
+          <td>No — local only</td>
+        </tr>
+        <tr>
+          <td><strong>Vibration</strong><br><small>(VIBRATE)</small></td>
+          <td>Provides haptic feedback for VIP notifications.</td>
+          <td>No — local only</td>
+        </tr>
+        <tr>
+          <td><strong>Internet access</strong><br><small>(INTERNET)</small></td>
+          <td>Used for: (a) in-app subscription purchases via Google Play Billing, and (b) the optional AI Digest Summary feature (Pro only, opt-in, see Section 4).</td>
+          <td>Limited (see Sections 3 &amp; 4)</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <!-- 3 -->
+  <h2>3. In-App Purchases &amp; Subscriptions</h2>
+  <p>Notificus offers an optional Pro subscription managed through <strong>Google Play Billing</strong> and processed by <strong>RevenueCat</strong> (a third-party subscription management platform).</p>
+  <p>When you subscribe, Google Play and RevenueCat process your payment and subscription status. RevenueCat may receive:</p>
+  <ul>
+    <li>A non-reversible device or installation identifier used to validate your subscription</li>
+    <li>Your subscription status (active, expired, cancelled)</li>
+    <li>Purchase tokens from Google Play</li>
+  </ul>
+  <p>RevenueCat does not receive your name, email, contact list, notifications, or any content from your device. RevenueCat's privacy policy is available at <a href="https://www.revenuecat.com/privacy" target="_blank" rel="noopener">revenuecat.com/privacy</a>.</p>
+  <p>Payment processing is handled entirely by Google Play. We do not store or see your payment card details.</p>
+
+  <!-- 4 -->
+  <h2>4. Optional AI Digest Summary (Pro — Opt-In)</h2>
+  <p>Pro subscribers may optionally enable an AI-powered digest summary. This feature is <strong>off by default</strong> and must be manually turned on in Settings.</p>
+  <p>When enabled, the app sends a small, pre-processed data payload to a third-party AI provider (Google Gemini or OpenAI, depending on your selection) using <strong>your own API key</strong>. The payload contains:</p>
+  <ul>
+    <li>App names (e.g., "WhatsApp", "Gmail")</li>
+    <li>Notification category labels (e.g., "3 messages", "1 delivery update")</li>
+    <li>Aggregated counts and intent classifications</li>
+  </ul>
+  <p><strong>The raw text of your notifications (message bodies, email subjects, etc.) is never sent.</strong> Only anonymized structural metadata is transmitted.</p>
+  <p>Your API key is stored locally on your device and is transmitted only to the chosen AI provider with each request. Notificus does not receive, store, or log your API key.</p>
+  <p>Third-party AI provider privacy policies:</p>
+  <ul>
+    <li>Google Gemini: <a href="https://policies.google.com/privacy" target="_blank" rel="noopener">policies.google.com/privacy</a></li>
+    <li>OpenAI: <a href="https://openai.com/privacy" target="_blank" rel="noopener">openai.com/privacy</a></li>
+  </ul>
+
+  <!-- 5 -->
+  <h2>5. Data Storage &amp; Retention</h2>
+  <p>All app data — notification history, VIP lists, settings, and digest summaries — is stored exclusively on your device using Android's secure local storage (Capacitor Preferences / SharedPreferences). No copy of this data is stored on any Notificus server.</p>
+  <p>You can delete all stored data at any time by going to <strong>Settings → Reset App Data</strong>, or by uninstalling the app.</p>
+
+  <!-- 6 -->
+  <h2>6. Data We Do Not Collect</h2>
+  <p>Notificus does not collect, store, or transmit:</p>
+  <ul>
+    <li>Your name, email address, or any account credentials</li>
+    <li>The text content of your notifications</li>
+    <li>Your location</li>
+    <li>Device identifiers for advertising purposes</li>
+    <li>Usage analytics or crash reports to Notificus servers</li>
+    <li>Any data used for targeted advertising</li>
+  </ul>
+  <p>Notificus does not contain any advertising SDKs and does not share data with advertisers.</p>
+
+  <!-- 7 -->
+  <h2>7. Third-Party Services Summary</h2>
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr>
+          <th>Service</th>
+          <th>Purpose</th>
+          <th>Data Shared</th>
+          <th>Privacy Policy</th>
+        </tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Google Play</td>
+          <td>App distribution &amp; payment processing</td>
+          <td>Purchase &amp; billing info</td>
+          <td><a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Link</a></td>
+        </tr>
+        <tr>
+          <td>RevenueCat</td>
+          <td>Subscription management</td>
+          <td>Subscription status, device token</td>
+          <td><a href="https://www.revenuecat.com/privacy" target="_blank" rel="noopener">Link</a></td>
+        </tr>
+        <tr>
+          <td>Google Gemini (optional)</td>
+          <td>AI digest summaries — opt-in Pro feature</td>
+          <td>Anonymized notification metadata only</td>
+          <td><a href="https://policies.google.com/privacy" target="_blank" rel="noopener">Link</a></td>
+        </tr>
+        <tr>
+          <td>OpenAI (optional)</td>
+          <td>AI digest summaries — opt-in Pro feature</td>
+          <td>Anonymized notification metadata only</td>
+          <td><a href="https://openai.com/privacy" target="_blank" rel="noopener">Link</a></td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+
+  <!-- 8 -->
+  <h2>8. Children's Privacy</h2>
+  <p>Notificus is not directed to children under the age of 13. We do not knowingly collect any personal information from children. If you believe a child under 13 has used the app, please contact us so we can take appropriate action.</p>
+
+  <!-- 9 -->
+  <h2>9. Your Rights</h2>
+  <p>Because all app data is stored only on your device, you have full control over it at all times. You can:</p>
+  <ul>
+    <li><strong>Access your data</strong> by reviewing the app's settings and notification history at any time</li>
+    <li><strong>Delete your data</strong> via Settings → Reset App Data, or by uninstalling the app</li>
+    <li><strong>Revoke permissions</strong> at any time in Android Settings → Apps → Notificus → Permissions</li>
+    <li><strong>Opt out of AI features</strong> by disabling AI Digest Summary in Settings (it is off by default)</li>
+  </ul>
+  <p>For subscription-related data held by RevenueCat, you may contact them directly at <a href="https://www.revenuecat.com/privacy" target="_blank" rel="noopener">revenuecat.com/privacy</a>.</p>
+
+  <!-- 10 -->
+  <h2>10. Security</h2>
+  <p>All data is stored using Android's built-in secure local storage mechanisms. The app uses HTTPS for all network requests. We do not operate any servers that store your personal data. Network security is enforced via Android's network security configuration.</p>
+
+  <!-- 11 -->
+  <h2>11. Changes to This Policy</h2>
+  <p>We may update this Privacy Policy from time to time. When we do, we will update the "Last updated" date at the top of this page. For significant changes, we will notify you via an in-app notice. Continued use of Notificus after changes take effect constitutes your acceptance of the updated policy.</p>
+
+  <!-- 12 -->
+  <h2>12. Contact Us</h2>
+  <p>If you have any questions or concerns about this Privacy Policy or the app's data practices, please contact us:</p>
+  <ul>
+    <li>Email: <a href="mailto:azbrandingid@gmail.com">azbrandingid@gmail.com</a></li>
+  </ul>
+
+  <footer>
+    <p>&copy; 2026 Notificus. All rights reserved.</p>
+  </footer>
+
+</div>
+</body>
+</html>
